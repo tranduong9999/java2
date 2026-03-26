@@ -1,0 +1,1 @@
+public interface CardPayable extends PaymentMethod {}

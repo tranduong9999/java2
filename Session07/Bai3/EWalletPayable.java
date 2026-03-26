@@ -1,0 +1,1 @@
+public interface EWalletPayable extends PaymentMethod {}
